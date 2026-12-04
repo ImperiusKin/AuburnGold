@@ -9803,6 +9803,78 @@
       "secondary_tileset": "gTileset_NewBarkTown",
       "border_filepath": "data/layouts/PalletTownRevamp/border.bin",
       "blockdata_filepath": "data/layouts/PalletTownRevamp/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_POKEMON_SCHOOL",
+      "name": "NewBarkTown_PokemonSchool_Layout",
+      "width": 12,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokemonSchool",
+      "border_filepath": "data/layouts/NewBarkTown_PokemonSchool/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_PokemonSchool/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOTEL",
+      "name": "NewBarkTown_Hotel_Layout",
+      "width": 17,
+      "height": 11,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/NewBarkTown_Hotel/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_Hotel/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOUSE_1",
+      "name": "NewBarkTown_House_1_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/NewBarkTown_House_1/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_House_1/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOUSE_2",
+      "name": "NewBarkTown_House_2_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/NewBarkTown_House_2/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_House_2/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOUSE_3",
+      "name": "NewBarkTown_House_3_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/NewBarkTown_House_3/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_House_3/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOSPITAL",
+      "name": "NewBarkTown_Hospital_Layout",
+      "width": 14,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Pokemon_Center_Jotho",
+      "border_filepath": "data/layouts/NewBarkTown_Hospital/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_Hospital/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_HOUSE_4",
+      "name": "NewBarkTown_House_4_Layout",
+      "width": 14,
+      "height": 14,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/NewBarkTown_House_4/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_House_4/map.bin"
     }
   ]
 }

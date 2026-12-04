@@ -1,0 +1,44 @@
+mapscripts NewBarkTown_Hotel_MapScripts {}
+
+script NewBarkTown_Hotel_EventScript_Receptionist{
+	msgbox(NewBarkTown_Hotel_Text_ThisHotelIsForPeople, MSGBOX_NPC)
+	end
+}
+
+script NewBarkTown_Hotel_EventScript_Beauty{
+	msgbox(NewBarkTown_Hotel_Text_OnVacationWithBrotherAndBoyfriend, MSGBOX_NPC)
+	end
+}
+
+script NewBarkTown_Hotel_EventScript_BeautyBoyfriend{
+	msgbox(NewBarkTown_Hotel_Text_WhyDidSheBringBrother, MSGBOX_NPC)
+	end
+}
+
+script NewBarkTown_Hotel_EventScript_BeautyBrother{
+	msgbox(NewBarkTown_Hotel_Text_SisBroughtMeOnVacation, MSGBOX_NPC)
+	end
+}
+
+text NewBarkTown_Hotel_Text_ThisHotelIsForPeople{
+	"POKéMON?\n"
+	"No, this is a hotel for people.\p"
+	"We're full up, unfortunately.$"
+}
+
+text NewBarkTown_Hotel_Text_OnVacationWithBrotherAndBoyfriend{
+	"I'm on vacation with my brother and\n"
+	"boyfriend.\p"
+	"NEWBARK is such a pretty town!$"
+}
+
+text NewBarkTown_Hotel_Text_WhyDidSheBringBrother{
+	"Why?\n"
+	"Why did she bring her brother?$"
+}
+
+text NewBarkTown_Hotel_Text_SisBroughtMeOnVacation{
+	"Yippee! I'm on vacation!\n"
+	"My sis brought me along! Awesome!$"
+}
+

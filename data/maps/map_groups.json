@@ -181,14 +181,20 @@
     "Catallia_City_Pokemon_Center",
     "Happy_Town_Pokemon_Center",
     "Amberite_Valley_Shopping_Area",
-    "Route32_Pokemon_Center"
+    "Route32_Pokemon_Center",
+    "NewBarkTown_House_1",
+    "NewBarkTown_House_2",
+    "NewBarkTown_House_3",
+    "NewBarkTown_Hospital",
+    "NewBarkTown_House_4"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
     "LittlerootTown_BrendansHouse_2F",
     "LittlerootTown_MaysHouse_1F",
     "LittlerootTown_MaysHouse_2F",
-    "LittlerootTown_ProfessorBirchsLab"
+    "LittlerootTown_ProfessorBirchsLab",
+    "NewBarkTown_Hotel"
   ],
   "gMapGroup_IndoorOldale": [
     "OldaleTown_House1",
@@ -296,7 +302,8 @@
     "RustboroCity_Flat2_1F",
     "RustboroCity_Flat2_2F",
     "RustboroCity_Flat2_3F",
-    "RustboroCity_House3"
+    "RustboroCity_House3",
+    "NewBarkTown_PokemonSchool"
   ],
   "gMapGroup_IndoorFortree": [
     "FortreeCity_House1",

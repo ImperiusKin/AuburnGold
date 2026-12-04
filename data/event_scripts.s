@@ -1770,9 +1770,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/TestMap/scripts.inc"
 
-
 	.include "data/maps/Violet_City_Connection_Route31/scripts.inc"
-
 
 	.include "data/maps/Violet_City_Pokemon_Center/scripts.inc"
 
@@ -1780,11 +1778,9 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/Amberite_Valley_Pokemon_Center/scripts.inc"
 
-
 	.include "data/maps/Route29_Connection_Cherrygrove_City/scripts.inc"
 
 	.include "data/maps/Cherrygrove_City_Connection_Bluemoon_Falls/scripts.inc"
-
 
 	.include "data/maps/Hallu_Forest_Connection_Mt_Freeze/scripts.inc"
 
@@ -1801,3 +1797,17 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Route32_Pokemon_Center/scripts.inc"
 
 	.include "data/maps/PalletTownRevamp/scripts.inc"
+
+	.include "data/maps/NewBarkTown_PokemonSchool/scripts.inc"
+
+	.include "data/maps/NewBarkTown_Hotel/scripts.inc"
+
+	.include "data/maps/NewBarkTown_House_1/scripts.inc"
+
+	.include "data/maps/NewBarkTown_House_2/scripts.inc"
+
+	.include "data/maps/NewBarkTown_House_3/scripts.inc"
+
+	.include "data/maps/NewBarkTown_Hospital/scripts.inc"
+
+	.include "data/maps/NewBarkTown_House_4/scripts.inc"

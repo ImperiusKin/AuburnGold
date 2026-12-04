@@ -459,3 +459,91 @@ script NewBarkTown_EventScript_Fixing_Clerk{
     release
     end
 }
+
+script NewBarkTown_EventScript_Pokemon_School_Sign{
+    lock
+    msgbox(format("New Bark Town - Pokémon School."))
+    release
+}
+
+script NewBarkTown_EventScript_Hotel_Sign{
+    lock
+    msgbox(format("New Bark Town - Hotel."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_Sign{
+    lock
+    msgbox(format("New Bark Town - Hospital."))
+    release
+}
+
+script NewBarkTown_EventScript_House_NPC_1{
+    lock
+    faceplayer
+    msgbox(format("At this time of the year this town is pretty busy."))
+    release
+}
+
+script NewBarkTown_EventScript_House_NPC_2{
+    lock
+    faceplayer
+    msgbox(format("If I was going to an adventure I would choose a cute Pokémon like Eevee as my partner."))
+    release
+}
+
+script NewBarkTown_EventScript_House_NPC_3{
+    lock
+    faceplayer
+    msgbox(format("I tried going to one of Professor Elm adventures once, I only made it as far as Goldenrod City."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_Clerk{
+    lock
+    faceplayer
+    msgbox(format("Welcome to New Bark Town Hospital, please do not confuse it with the Pokémon Center."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_Policeman{
+    lock
+    faceplayer
+    msgbox(format("This area is reserved for patients and their families."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_Psychic{
+    lock
+    faceplayer
+    msgbox(format("My sister got bitten by a stray Rattata and had to be taken care by the doctors here."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_PokeFan_F{
+    lock
+    faceplayer
+    msgbox(format("My son fell off from a tree by trying to play with an Aipom, luckily it was nothing serious."))
+    release
+}
+
+script NewBarkTown_EventScript_Hospital_Kid{
+    lock
+    faceplayer
+    msgbox(format("I really like playing with wild Pokémon but I always get in trouble because of it."))
+    release
+}
+
+script NewBarkTown_EventScript_Elm_House_Woman{
+    lock
+    faceplayer
+    msgbox(format("My husband was researching Pokémon Eggs not to long ago and now he is one of the heads of this region biggest events."))
+    release
+}
+
+script NewBarkTown_EventScript_Elm_House_Youngster{
+    lock
+    faceplayer
+    msgbox(format("My dad won't let me participate on his event until I'm older but all my friends are already Pokémon trainers..."))
+    release
+}
