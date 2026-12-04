@@ -9875,6 +9875,16 @@
       "secondary_tileset": "gTileset_Players_House",
       "border_filepath": "data/layouts/NewBarkTown_House_4/border.bin",
       "blockdata_filepath": "data/layouts/NewBarkTown_House_4/map.bin"
+    },
+    {
+      "id": "LAYOUT_NEW_BARK_TOWN_GOLD_MANSION",
+      "name": "NewBarkTown_Gold_Mansion_Layout",
+      "width": 14,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Pokemon_Center_Jotho",
+      "border_filepath": "data/layouts/NewBarkTown_Gold_Mansion/border.bin",
+      "blockdata_filepath": "data/layouts/NewBarkTown_Gold_Mansion/map.bin"
     }
   ]
 }

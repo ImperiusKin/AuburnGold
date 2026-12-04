@@ -290,6 +290,19 @@
       "trainer_sight_or_berry_tree_id": "1",
       "script": "NULL",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_GEN4_NPC_103",
+      "x": 11,
+      "y": 32,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NewBarkTown_EventScript_Mansion_Policeman",
+      "flag": "0"
     }
   ],
   "warp_events": [
@@ -318,7 +331,7 @@
       "x": 11,
       "y": 31,
       "elevation": 0,
-      "dest_map": "MAP_NEW_BARK_TOWN_POKEMON_SCHOOL",
+      "dest_map": "MAP_NEW_BARK_TOWN_GOLD_MANSION",
       "dest_warp_id": "0"
     },
     {
@@ -441,7 +454,7 @@
       "y": 32,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "NewBarkTown_EventScript_Pokemon_School_Sign"
+      "script": "NewBarkTown_EventScript_Gold_Mansion_Sign"
     },
     {
       "type": "sign",

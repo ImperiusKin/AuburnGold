@@ -1811,3 +1811,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/NewBarkTown_Hospital/scripts.inc"
 
 	.include "data/maps/NewBarkTown_House_4/scripts.inc"
+
+	.include "data/maps/NewBarkTown_Gold_Mansion/scripts.inc"

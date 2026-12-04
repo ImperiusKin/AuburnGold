@@ -460,9 +460,9 @@ script NewBarkTown_EventScript_Fixing_Clerk{
     end
 }
 
-script NewBarkTown_EventScript_Pokemon_School_Sign{
+script NewBarkTown_EventScript_Gold_Mansion_Sign{
     lock
-    msgbox(format("New Bark Town - Pokémon School."))
+    msgbox(format("New Bark Town - Gold's Mansion."))
     release
 }
 
@@ -503,6 +503,13 @@ script NewBarkTown_EventScript_Hospital_Clerk{
     lock
     faceplayer
     msgbox(format("Welcome to New Bark Town Hospital. Please do not confuse it with the Pokémon Center."))
+    release
+}
+
+script NewBarkTown_EventScript_Mansion_Policeman{
+    lock
+    faceplayer
+    msgbox(format("This area is private property. You need permission from the mansion owner to enter."))
     release
 }
 
