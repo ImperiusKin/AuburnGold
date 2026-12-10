@@ -9885,6 +9885,57 @@
       "secondary_tileset": "gTileset_Pokemon_Center_Jotho",
       "border_filepath": "data/layouts/NewBarkTown_Gold_Mansion/border.bin",
       "blockdata_filepath": "data/layouts/NewBarkTown_Gold_Mansion/map.bin"
+    },
+    {
+      "id": "LAYOUT_CHERRYGROVE_CITY_RESEARCH_CENTER",
+      "name": "Cherrygrove_City_Research_Center_Layout",
+      "width": 14,
+      "height": 15,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Lab_Jotho",
+      "border_filepath": "data/layouts/Cherrygrove_City_Research_Center/border.bin",
+      "blockdata_filepath": "data/layouts/Cherrygrove_City_Research_Center/map.bin"
+    },
+    {
+      "id": "LAYOUT_CHERRYGROVE_CITY_PORT_WORKER_AREA",
+      "name": "Cherrygrove_City_Port_Worker_Area_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/Cherrygrove_City_Port_Worker_Area/border.bin",
+      "blockdata_filepath": "data/layouts/Cherrygrove_City_Port_Worker_Area/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_CHERRYGROVE_CITY_HOUSE_1",
+      "name": "Cherrygrove_City_House_1_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/Cherrygrove_City_House_1/border.bin",
+      "blockdata_filepath": "data/layouts/Cherrygrove_City_House_1/map.bin"
+    },
+    {
+      "id": "LAYOUT_CHERRYGROVE_CITY_HOUSE_3",
+      "name": "Cherrygrove_City_House_3_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/Cherrygrove_City_House_3/border.bin",
+      "blockdata_filepath": "data/layouts/Cherrygrove_City_House_3/map.bin"
+    },
+    {
+      "id": "LAYOUT_CHERRYGROVE_CITY_HOUSE_2",
+      "name": "Cherrygrove_City_House_2_Layout",
+      "width": 9,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/Cherrygrove_City_House_2/border.bin",
+      "blockdata_filepath": "data/layouts/Cherrygrove_City_House_2/map.bin"
     }
   ]
 }

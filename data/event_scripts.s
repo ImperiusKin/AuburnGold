@@ -1813,3 +1813,13 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/NewBarkTown_House_4/scripts.inc"
 
 	.include "data/maps/NewBarkTown_Gold_Mansion/scripts.inc"
+
+	.include "data/maps/Cherrygrove_City_Research_Center/scripts.inc"
+
+	.include "data/maps/Cherrygrove_City_Port_Worker_Area/scripts.inc"
+
+	.include "data/maps/Cherrygrove_City_House_1/scripts.inc"
+
+	.include "data/maps/Cherrygrove_City_House_3/scripts.inc"
+
+	.include "data/maps/Cherrygrove_City_House_2/scripts.inc"

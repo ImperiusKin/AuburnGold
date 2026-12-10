@@ -187,7 +187,11 @@
     "NewBarkTown_House_3",
     "NewBarkTown_Hospital",
     "NewBarkTown_House_4",
-    "NewBarkTown_Gold_Mansion"
+    "NewBarkTown_Gold_Mansion",
+    "Cherrygrove_City_Research_Center",
+    "Cherrygrove_City_House_1",
+    "Cherrygrove_City_House_2",
+    "Cherrygrove_City_House_3"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -274,7 +278,8 @@
     "SlateportCity_House",
     "SlateportCity_PokemonCenter_1F",
     "SlateportCity_PokemonCenter_2F",
-    "SlateportCity_Mart"
+    "SlateportCity_Mart",
+    "Cherrygrove_City_Port_Worker_Area"
   ],
   "gMapGroup_IndoorMauville": [
     "MauvilleCity_Gym",
