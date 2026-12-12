@@ -302,13 +302,6 @@ void ItemUseOutOfBattle_HexOrb(u8 taskId)
     sItemUseOnFieldCB = Task_AccessHexOrbScript;
     SetUpItemUseOnFieldCallback(taskId);
 }
-
-void ItemUseOutOfBattle_CandyBox(u8 taskId)
-{
-    sItemUseOnFieldCB = Task_AccessTimeChanger;
-    SetUpItemUseOnFieldCallback(taskId);
-}
-
 void ItemUseOutOfBattle_NatureChanger(u8 taskId)
 {
     sItemUseOnFieldCB = Task_AccessNatureChangerScript;
@@ -980,6 +973,12 @@ void ItemUseOutOfBattle_PPUp(u8 taskId)
 void ItemUseOutOfBattle_RareCandy(u8 taskId)
 {
     gItemUseCB = ItemUseCB_RareCandy;
+    SetUpItemUseCallback(taskId);
+}
+
+void ItemUseOutOfBattle_CandyBox(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_CandyBox;
     SetUpItemUseCallback(taskId);
 }
 

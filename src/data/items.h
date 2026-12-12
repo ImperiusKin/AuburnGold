@@ -18119,7 +18119,7 @@ const struct ItemInfo gItemsInfo[] =
             "you change a\n"
             "Pokémon level."),
         .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_FIELD,
+        .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CandyBox,
         .iconPic = gItemIcon_CandyBox,
         .iconPalette = gItemIconPalette_CandyBox,

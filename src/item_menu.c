@@ -1868,7 +1868,7 @@ static bool8 IsItemBannedFromUse(u16 item){
         switch(item){
             case ITEM_REVIVE:
             case ITEM_MAX_REVIVE:
-            case ITEM_RARE_CANDY:
+            //case ITEM_RARE_CANDY:
             case ITEM_SACRED_ASH:
                 return TRUE;
             break;
