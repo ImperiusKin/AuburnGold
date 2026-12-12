@@ -1916,6 +1916,15 @@ const u16 gItemIconPalette_BerryPouch[] = INCGFX_U16("graphics/items/icon_palett
 const u32 gItemIcon_PokemonBoxLink[] = INCGFX_U32("graphics/items/icons/pokemon_box_link.png", ".4bpp.smol");
 const u16 gItemIconPalette_PokemonBoxLink[] = INCGFX_U16("graphics/items/icon_palettes/pokemon_box_link.pal", ".gbapal");
 
+const u32 gItemIcon_MintBox[] = INCGFX_U32("graphics/items/icons/mint_box.png", ".4bpp.smol");
+const u16 gItemIconPalette_MintBox[] = INCGFX_U16("graphics/items/icon_palettes/mint_box.pal", ".gbapal");
+
+const u32 gItemIcon_CandyBox[] = INCGFX_U32("graphics/items/icons/candy_box.png", ".4bpp.smol");
+const u16 gItemIconPalette_CandyBox[] = INCGFX_U16("graphics/items/icon_palettes/candy_box.pal", ".gbapal");
+
+const u32 gItemIcon_PokeVial[] = INCGFX_U32("graphics/items/icons/poke_vial.png", ".4bpp.smol");
+const u16 gItemIconPalette_PokeVial[] = INCGFX_U16("graphics/items/icon_palettes/poke_vial.pal", ".gbapal");
+
 const u32 gItemIcon_CoinCase[] = INCGFX_U32("graphics/items/icons/coin_case.png", ".4bpp.smol");
 const u16 gItemIconPalette_CoinCase[] = INCGFX_U16("graphics/items/icon_palettes/coin_case.pal", ".gbapal");
 

@@ -769,6 +769,26 @@ void Script_SetStatus1(struct ScriptContext *ctx)
     }
 }
 
+void Script_SetNature(struct ScriptContext *ctx)
+{
+    u32 slot = VarGet(ScriptReadHalfword(ctx));
+    u32 nature = VarGet(VAR_TEMP_F);
+    u32 currentNature = GetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_HIDDEN_NATURE, NULL);
+    u16 canSetNature = SET_STATUS_POSSIBLE; //CanPartyMonBeSetWithStatus(slot, nature);
+
+    Script_RequestEffects(SCREFF_V1 | SCREFF_SAVE);
+
+    if(currentNature == canSetNature)
+        canSetNature = SET_STATUS_NOT_POSSIBLE_TYPE;
+
+    VarSet(VAR_0x8004, canSetNature);
+
+    if(canSetNature == SET_STATUS_POSSIBLE){
+        SetMonData(&gParties[B_TRAINER_PLAYER][slot], MON_DATA_HIDDEN_NATURE, &nature);
+        CalculateMonStats(&gParties[B_TRAINER_PLAYER][slot]);
+    }
+}
+
 void Script_SetKO(struct ScriptContext *ctx)
 {
     u32 slot = VarGet(ScriptReadHalfword(ctx));

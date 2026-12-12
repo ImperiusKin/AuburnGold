@@ -285,6 +285,12 @@ static void Task_AccessHexOrbScript(u8 taskId)
     DestroyTask(taskId);
 }
 
+static void Task_AccessNatureChangerScript(u8 taskId)
+{
+    ScriptContext_SetupScript(EventScript_Nature_Changer);
+    DestroyTask(taskId);
+}
+
 void ItemUseOutOfBattle_TimeChanger(u8 taskId)
 {
     sItemUseOnFieldCB = Task_AccessTimeChanger;
@@ -305,7 +311,7 @@ void ItemUseOutOfBattle_CandyBox(u8 taskId)
 
 void ItemUseOutOfBattle_NatureChanger(u8 taskId)
 {
-    sItemUseOnFieldCB = Task_AccessTimeChanger;
+    sItemUseOnFieldCB = Task_AccessNatureChangerScript;
     SetUpItemUseOnFieldCallback(taskId);
 }
 

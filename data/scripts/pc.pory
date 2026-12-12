@@ -302,3 +302,71 @@ script EventScript_HexOrb_Single_Egg{
 	releaseall
 	end
 }
+
+script EventScript_Nature_Changer{
+	msgbox(format("Choose a Pokémon to change its nature."), MSGBOX_DEFAULT)
+	special(ChoosePartyMon)
+	goto_if_ge(VAR_0x8004, PARTY_SIZE, EventScript_Nature_Changer_Cancel)
+	specialvar(VAR_RESULT, ScriptGetPartyMonSpecies)
+	goto_if_eq(VAR_RESULT, SPECIES_EGG, EventScript_Nature_Changer_Egg)
+	dynmultipush(format("Adamant (+Atk -SpAtk)"),   NATURE_ADAMANT)
+	dynmultipush(format("Bashful (Neutral)"),       NATURE_BASHFUL)
+	dynmultipush(format("Bold (+Def -Atk)"),        NATURE_BOLD)
+	dynmultipush(format("Brave (+Atk -Speed)"),     NATURE_BRAVE)
+	dynmultipush(format("Calm (+SpDef -Atk)"),      NATURE_CALM)
+	dynmultipush(format("Careful (+SpDef -SpAtk)"), NATURE_CAREFUL)
+	dynmultipush(format("Docile (Neutral)"),        NATURE_DOCILE)
+	dynmultipush(format("Gentle (+SpDef -Def)"),    NATURE_GENTLE)
+	dynmultipush(format("Hardy (Neutral)"),         NATURE_HARDY)
+	dynmultipush(format("Hasty (+Speed -Def)"),     NATURE_HASTY)
+	dynmultipush(format("Impish (+Def -SpAtk)"),    NATURE_IMPISH)
+	dynmultipush(format("Jolly (+Speed -SpAtk)"),   NATURE_JOLLY)
+	dynmultipush(format("Lax (+Def -SpDef)"),       NATURE_LAX)
+	dynmultipush(format("Lonely (+Atk -Def)"),      NATURE_LONELY)
+	dynmultipush(format("Mild (+SpAtk -Def)"),      NATURE_MILD)
+	dynmultipush(format("Modest (+SpAtk -Atk)"),    NATURE_MODEST)
+	dynmultipush(format("Naive (+Speed -SpDef)"),   NATURE_NAIVE)
+	dynmultipush(format("Naughty (+Atk -SpDef)"),   NATURE_NAUGHTY)
+	dynmultipush(format("Quiet (+SpAtk -Speed)"),   NATURE_QUIET)
+	dynmultipush(format("Quirky (Neutral)"),        NATURE_QUIRKY)
+	dynmultipush(format("Rash (+SpAtk -SpDef)"),    NATURE_RASH)
+	dynmultipush(format("Relaxed (+Def -Speed)"),   NATURE_RELAXED)
+	dynmultipush(format("Sassy (+SpDef -Speed)"),   NATURE_SASSY)
+	dynmultipush(format("Serious (Neutral)"),       NATURE_SERIOUS)
+	dynmultipush(format("Timid (+Speed -Atk)"),     NATURE_TIMID)
+	dynmultipush(format("Cancel"), NUM_NATURES)
+	bufferpartymonnick(STR_VAR_1, VAR_0x8004)
+	msgbox(format("What nature do you want {STR_VAR_1} to have?"), MSGBOX_DEFAULT)
+
+	dynmultistack(0, 0, FALSE, 6, FALSE, NATURE_ADAMANT, NULL)
+	switch(var(VAR_RESULT)){
+		default:
+			copyvar(VAR_TEMP_F, VAR_RESULT)
+			setnature(VAR_0x8004)
+			if(var(VAR_0x8004) == SET_STATUS_POSSIBLE){
+				msgbox(format("{STR_VAR_1} nature changed!"), MSGBOX_DEFAULT)
+			}
+			else{
+				msgbox(format("{STR_VAR_1} already has that nature!"), MSGBOX_DEFAULT)
+			}
+		break
+		case NUM_NATURES:
+		case MULTI_B_PRESSED:
+			goto(EventScript_Nature_Changer_Cancel)
+		break
+	}
+	releaseall
+	end
+}
+
+script EventScript_Nature_Changer_Cancel{
+	msgbox(format("{STR_VAR_1} nature stayed the same!"), MSGBOX_DEFAULT)
+	releaseall
+	end
+}
+
+script EventScript_Nature_Changer_Egg{
+	msgbox(format("Egg's nature can't be changed!"), MSGBOX_DEFAULT)
+	releaseall
+	end
+}

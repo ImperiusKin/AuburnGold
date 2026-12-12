@@ -15871,8 +15871,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_PokeVial,
-        .iconPic = gItemIcon_BerryPouch,
-        .iconPalette = gItemIconPalette_BerryPouch,
+        .iconPic = gItemIcon_PokeVial,
+        .iconPalette = gItemIconPalette_PokeVial,
     },
 
     [ITEM_GRACIDEA] =
@@ -18121,13 +18121,13 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_CandyBox,
-        .iconPic = gItemIcon_BerryPouch,
-        .iconPalette = gItemIconPalette_BerryPouch,
+        .iconPic = gItemIcon_CandyBox,
+        .iconPalette = gItemIconPalette_CandyBox,
     },
  
     [ITEM_NATURE_CHANGER] =
     {
-        .name = ITEM_NAME("Nature Changer"),
+        .name = ITEM_NAME("Mint Box"),
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
@@ -18137,8 +18137,8 @@ const struct ItemInfo gItemsInfo[] =
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_NatureChanger,
-        .iconPic = gItemIcon_BerryPouch,
-        .iconPalette = gItemIconPalette_BerryPouch,
+        .iconPic = gItemIcon_MintBox,
+        .iconPalette = gItemIconPalette_MintBox,
     },
  
     [ITEM_GENDER_CHANGER] =
@@ -18147,15 +18147,15 @@ const struct ItemInfo gItemsInfo[] =
         .price = 0,
         .importance = 1,
         .description = COMPOUND_STRING(
-            "An item that lets\n"
-            "you change a\n"
-            "Gender nature."),
+            "Lets you change\n"
+            "some specific\n"
+            "Pokémon gender."),
         .pocket = POCKET_KEY_ITEMS,
         .sortType = ITEM_TYPE_FIELD_USE,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_GenderChanger,
-        .iconPic = gItemIcon_BerryPouch,
-        .iconPalette = gItemIconPalette_BerryPouch,
+        .iconPic = gItemIcon_BerserkGene,
+        .iconPalette = gItemIconPalette_BerserkGene,
     },
 };
 

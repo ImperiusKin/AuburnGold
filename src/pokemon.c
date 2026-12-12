@@ -1826,7 +1826,7 @@ u8 GetBoxMonGender(struct BoxPokemon *boxMon)
             return MON_FEMALE;
     }
     else{
-        if(genderReversed)
+        if(!genderReversed)
             return MON_MALE;
         else
             return MON_FEMALE;

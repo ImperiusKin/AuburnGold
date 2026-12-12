@@ -2358,6 +2358,12 @@
 	.2byte \slot
 	.endm
 
+	@ Inflicts \nature change to the Pokémon in \slot.
+	.macro setnature slot:req
+	callnative Script_SetNature, requests_effects=1
+	.2byte \slot
+	.endm
+
 	@ Sets the hp to 0 for the Pokémon in \slot.
 	.macro setko slot:req
 	callnative Script_SetKO, requests_effects=1

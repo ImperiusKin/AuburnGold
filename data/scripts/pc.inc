@@ -528,6 +528,123 @@ EventScript_HexOrb_Single_Egg::
 	end
 
 
+EventScript_Nature_Changer::
+# 307 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Text_0, MSGBOX_DEFAULT
+# 308 "data/scripts/pc.pory"
+	special ChoosePartyMon
+# 309 "data/scripts/pc.pory"
+	goto_if_ge VAR_0x8004, PARTY_SIZE, EventScript_Nature_Changer_Cancel
+# 310 "data/scripts/pc.pory"
+	specialvar VAR_RESULT, ScriptGetPartyMonSpecies
+# 311 "data/scripts/pc.pory"
+	goto_if_eq VAR_RESULT, SPECIES_EGG, EventScript_Nature_Changer_Egg
+# 312 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_1, NATURE_ADAMANT
+# 313 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_2, NATURE_BASHFUL
+# 314 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_3, NATURE_BOLD
+# 315 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_4, NATURE_BRAVE
+# 316 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_5, NATURE_CALM
+# 317 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_6, NATURE_CAREFUL
+# 318 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_7, NATURE_DOCILE
+# 319 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_8, NATURE_GENTLE
+# 320 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_9, NATURE_HARDY
+# 321 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_10, NATURE_HASTY
+# 322 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_11, NATURE_IMPISH
+# 323 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_12, NATURE_JOLLY
+# 324 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_13, NATURE_LAX
+# 325 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_14, NATURE_LONELY
+# 326 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_15, NATURE_MILD
+# 327 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_16, NATURE_MODEST
+# 328 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_17, NATURE_NAIVE
+# 329 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_18, NATURE_NAUGHTY
+# 330 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_19, NATURE_QUIET
+# 331 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_20, NATURE_QUIRKY
+# 332 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_21, NATURE_RASH
+# 333 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_22, NATURE_RELAXED
+# 334 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_23, NATURE_SASSY
+# 335 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_24, NATURE_SERIOUS
+# 336 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_25, NATURE_TIMID
+# 337 "data/scripts/pc.pory"
+	dynmultipush EventScript_Nature_Changer_Text_26, NUM_NATURES
+# 338 "data/scripts/pc.pory"
+	bufferpartymonnick STR_VAR_1, VAR_0x8004
+# 339 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Text_27, MSGBOX_DEFAULT
+# 341 "data/scripts/pc.pory"
+	dynmultistack 0, 0, FALSE, 6, FALSE, NATURE_ADAMANT, NULL
+# 342 "data/scripts/pc.pory"
+	switch VAR_RESULT
+# 353 "data/scripts/pc.pory"
+	case NUM_NATURES, EventScript_Nature_Changer_4
+# 354 "data/scripts/pc.pory"
+	case MULTI_B_PRESSED, EventScript_Nature_Changer_4
+# 344 "data/scripts/pc.pory"
+	copyvar VAR_TEMP_F, VAR_RESULT
+# 345 "data/scripts/pc.pory"
+	setnature VAR_0x8004
+# 346 "data/scripts/pc.pory"
+	compare VAR_0x8004, SET_STATUS_POSSIBLE
+	goto_if_eq EventScript_Nature_Changer_6
+# 350 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Text_29, MSGBOX_DEFAULT
+EventScript_Nature_Changer_5:
+EventScript_Nature_Changer_1:
+# 358 "data/scripts/pc.pory"
+	releaseall
+	end
+
+EventScript_Nature_Changer_4:
+# 355 "data/scripts/pc.pory"
+	goto EventScript_Nature_Changer_Cancel
+	goto EventScript_Nature_Changer_1
+
+EventScript_Nature_Changer_6:
+# 347 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Text_28, MSGBOX_DEFAULT
+	goto EventScript_Nature_Changer_5
+
+
+EventScript_Nature_Changer_Cancel::
+# 363 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Cancel_Text_0, MSGBOX_DEFAULT
+# 364 "data/scripts/pc.pory"
+	releaseall
+	end
+
+
+EventScript_Nature_Changer_Egg::
+# 369 "data/scripts/pc.pory"
+	msgbox EventScript_Nature_Changer_Egg_Text_0, MSGBOX_DEFAULT
+# 370 "data/scripts/pc.pory"
+	releaseall
+	end
+
+
 EventScript_AccessTimeChanger_Text_0:
 # 88 "data/scripts/pc.pory"
 	.string "What time do you want to set?$"
@@ -699,3 +816,134 @@ EventScript_HexOrb_Single_Cancel_Text_0:
 EventScript_HexOrb_Single_Egg_Text_0:
 # 301 "data/scripts/pc.pory"
 	.string "Eggs can't be inflicted with status!$"
+
+EventScript_Nature_Changer_Text_0:
+# 307 "data/scripts/pc.pory"
+	.string "Choose a Pokémon to change its nature.$"
+
+EventScript_Nature_Changer_Text_1:
+# 312 "data/scripts/pc.pory"
+	.string "Adamant (+Atk -SpAtk)$"
+
+EventScript_Nature_Changer_Text_2:
+# 313 "data/scripts/pc.pory"
+	.string "Bashful (Neutral)$"
+
+EventScript_Nature_Changer_Text_3:
+# 314 "data/scripts/pc.pory"
+	.string "Bold (+Def -Atk)$"
+
+EventScript_Nature_Changer_Text_4:
+# 315 "data/scripts/pc.pory"
+	.string "Brave (+Atk -Speed)$"
+
+EventScript_Nature_Changer_Text_5:
+# 316 "data/scripts/pc.pory"
+	.string "Calm (+SpDef -Atk)$"
+
+EventScript_Nature_Changer_Text_6:
+# 317 "data/scripts/pc.pory"
+	.string "Careful (+SpDef -SpAtk)$"
+
+EventScript_Nature_Changer_Text_7:
+# 318 "data/scripts/pc.pory"
+	.string "Docile (Neutral)$"
+
+EventScript_Nature_Changer_Text_8:
+# 319 "data/scripts/pc.pory"
+	.string "Gentle (+SpDef -Def)$"
+
+EventScript_Nature_Changer_Text_9:
+# 320 "data/scripts/pc.pory"
+	.string "Hardy (Neutral)$"
+
+EventScript_Nature_Changer_Text_10:
+# 321 "data/scripts/pc.pory"
+	.string "Hasty (+Speed -Def)$"
+
+EventScript_Nature_Changer_Text_11:
+# 322 "data/scripts/pc.pory"
+	.string "Impish (+Def -SpAtk)$"
+
+EventScript_Nature_Changer_Text_12:
+# 323 "data/scripts/pc.pory"
+	.string "Jolly (+Speed -SpAtk)$"
+
+EventScript_Nature_Changer_Text_13:
+# 324 "data/scripts/pc.pory"
+	.string "Lax (+Def -SpDef)$"
+
+EventScript_Nature_Changer_Text_14:
+# 325 "data/scripts/pc.pory"
+	.string "Lonely (+Atk -Def)$"
+
+EventScript_Nature_Changer_Text_15:
+# 326 "data/scripts/pc.pory"
+	.string "Mild (+SpAtk -Def)$"
+
+EventScript_Nature_Changer_Text_16:
+# 327 "data/scripts/pc.pory"
+	.string "Modest (+SpAtk -Atk)$"
+
+EventScript_Nature_Changer_Text_17:
+# 328 "data/scripts/pc.pory"
+	.string "Naive (+Speed -SpDef)$"
+
+EventScript_Nature_Changer_Text_18:
+# 329 "data/scripts/pc.pory"
+	.string "Naughty (+Atk -SpDef)$"
+
+EventScript_Nature_Changer_Text_19:
+# 330 "data/scripts/pc.pory"
+	.string "Quiet (+SpAtk -Speed)$"
+
+EventScript_Nature_Changer_Text_20:
+# 331 "data/scripts/pc.pory"
+	.string "Quirky (Neutral)$"
+
+EventScript_Nature_Changer_Text_21:
+# 332 "data/scripts/pc.pory"
+	.string "Rash (+SpAtk -SpDef)$"
+
+EventScript_Nature_Changer_Text_22:
+# 333 "data/scripts/pc.pory"
+	.string "Relaxed (+Def -Speed)$"
+
+EventScript_Nature_Changer_Text_23:
+# 334 "data/scripts/pc.pory"
+	.string "Sassy (+SpDef -Speed)$"
+
+EventScript_Nature_Changer_Text_24:
+# 335 "data/scripts/pc.pory"
+	.string "Serious (Neutral)$"
+
+EventScript_Nature_Changer_Text_25:
+# 336 "data/scripts/pc.pory"
+	.string "Timid (+Speed -Atk)$"
+
+EventScript_Nature_Changer_Text_26:
+# 337 "data/scripts/pc.pory"
+	.string "Cancel$"
+
+EventScript_Nature_Changer_Text_27:
+# 339 "data/scripts/pc.pory"
+	.string "What nature do you want {STR_VAR_1}\n"
+	.string "to have?$"
+
+EventScript_Nature_Changer_Text_28:
+# 347 "data/scripts/pc.pory"
+	.string "{STR_VAR_1} nature changed!$"
+
+EventScript_Nature_Changer_Text_29:
+# 350 "data/scripts/pc.pory"
+	.string "{STR_VAR_1} already has that\n"
+	.string "nature!$"
+
+EventScript_Nature_Changer_Cancel_Text_0:
+# 363 "data/scripts/pc.pory"
+	.string "{STR_VAR_1} nature stayed the\n"
+	.string "same!$"
+
+EventScript_Nature_Changer_Egg_Text_0:
+# 369 "data/scripts/pc.pory"
+	.string "Egg's nature can't be changed!$"
