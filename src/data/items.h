@@ -373,8 +373,9 @@ const struct ItemInfo gItemsInfo[] =
         .name = ITEM_NAME("Nuzlocke Ball"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "Always works when\n"
-            "in Nuzlocke mode."),
+            "Used for catching\n"
+            "wild Pokémon,\n"
+            "can't be sold."),
         .pocket = POCKET_POKE_BALLS,
         .type = ITEM_USE_BAG_MENU,
         .battleUsage = EFFECT_ITEM_THROW_BALL,
