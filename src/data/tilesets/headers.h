@@ -1739,3 +1739,14 @@ const struct Tileset gTileset_Connections =
     .metatileAttributes = gMetatileAttributes_Connections,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_Ecruteak =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_Ecruteak,
+    .palettes = gTilesetPalettes_Ecruteak,
+    .metatiles = gMetatiles_Ecruteak,
+    .metatileAttributes = gMetatileAttributes_Ecruteak,
+    .callback = NULL,
+};

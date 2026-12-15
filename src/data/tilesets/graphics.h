@@ -3378,3 +3378,22 @@ const u16 gTilesetPalettes_Connections[][16] =
 };
 
 const u32 gTilesetTiles_Connections[] = INCBIN_U32("data/tilesets/secondary/connections/tiles.4bpp.lz");
+
+const u16 gTilesetPalettes_Ecruteak[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/ecruteak/palettes/12.gbapal"),
+};
+
+const u32 gTilesetTiles_Ecruteak[] = INCBIN_U32("data/tilesets/secondary/ecruteak/tiles.4bpp.lz");

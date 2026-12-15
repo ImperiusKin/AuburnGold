@@ -462,3 +462,6 @@ const u16 gMetatileAttributes_Florando_City[] = INCBIN_U16("data/tilesets/second
 
 const u16 gMetatiles_Connections[] = INCBIN_U16("data/tilesets/secondary/connections/metatiles.bin");
 const u16 gMetatileAttributes_Connections[] = INCBIN_U16("data/tilesets/secondary/connections/metatile_attributes.bin");
+
+const u16 gMetatiles_Ecruteak[] = INCBIN_U16("data/tilesets/secondary/ecruteak/metatiles.bin");
+const u16 gMetatileAttributes_Ecruteak[] = INCBIN_U16("data/tilesets/secondary/ecruteak/metatile_attributes.bin");

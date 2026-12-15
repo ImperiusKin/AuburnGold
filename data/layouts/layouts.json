@@ -9936,6 +9936,16 @@
       "secondary_tileset": "gTileset_Players_House",
       "border_filepath": "data/layouts/Cherrygrove_City_House_2/border.bin",
       "blockdata_filepath": "data/layouts/Cherrygrove_City_House_2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ECRUTEAK_CITY",
+      "name": "Ecruteak_City_Layout",
+      "width": 54,
+      "height": 36,
+      "primary_tileset": "gTileset_General_Jotho",
+      "secondary_tileset": "gTileset_Ecruteak",
+      "border_filepath": "data/layouts/Ecruteak_City/border.bin",
+      "blockdata_filepath": "data/layouts/Ecruteak_City/map.bin"
     }
   ]
 }
