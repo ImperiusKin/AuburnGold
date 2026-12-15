@@ -44,6 +44,9 @@ const u32 gItemIcon_TimerBall[] = INCGFX_U32("graphics/items/icons/timer_ball.pn
 const u32 gItemIcon_QuickBall[] = INCGFX_U32("graphics/items/icons/quick_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_QuickBall[] = INCGFX_U16("graphics/items/icon_palettes/quick_ball.pal", ".gbapal");
 
+const u32 gItemIcon_NuzlockeBall[] = INCGFX_U32("graphics/items/icons/nuzlocke_ball.png", ".4bpp.smol");
+const u16 gItemIconPalette_NuzlockeBall[] = INCGFX_U16("graphics/items/icon_palettes/nuzlocke_ball.pal", ".gbapal");
+
 const u32 gItemIcon_RepeatBall[] = INCGFX_U32("graphics/items/icons/repeat_ball.png", ".4bpp.smol");
 const u16 gItemIconPalette_RepeatBall[] = INCGFX_U16("graphics/items/icon_palettes/repeat_ball.pal", ".gbapal");
 
@@ -2146,6 +2149,9 @@ const u16 gItemIconPalette_LustrousGlobe[] = INCGFX_U16("graphics/items/icon_pal
 
 const u32 gItemIcon_BerserkGene[] = INCGFX_U32("graphics/items/icons/berserk_gene.png", ".4bpp.smol");
 const u16 gItemIconPalette_BerserkGene[] = INCGFX_U16("graphics/items/icon_palettes/berserk_gene.pal", ".gbapal");
+
+const u32 gItemIcon_AbilityChanger[] = INCGFX_U32("graphics/items/icons/ability_changer.png", ".4bpp.smol");
+const u16 gItemIconPalette_AbilityChanger[] = INCGFX_U16("graphics/items/icon_palettes/ability_changer.pal", ".gbapal");
 
 const u32 gItemIcon_FairyFeather[] = INCGFX_U32("graphics/items/icons/fairy_feather.png", ".4bpp.smol");
 const u16 gItemIconPalette_FairyFeather[] = INCGFX_U16("graphics/items/icon_palettes/fairy_feather.pal", ".gbapal");

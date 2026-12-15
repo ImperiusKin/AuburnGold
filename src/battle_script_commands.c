@@ -9784,6 +9784,10 @@ static void ComputeBallData(u32 wildMonBattler, u32 playerBattler, struct BallDa
         if (ball->multiplier > (4 * ball->divider))
             ball->multiplier = 4 * ball->divider;
         break;
+    case BALL_NUZLOCKE:
+        if (FlagGet(FLAG_SYS_NUZLOCKE_MODE))
+            ball->guaranteedCapture = TRUE;
+        break;
     case BALL_QUICK:
         if (gBattleResults.battleTurnCounter == 0)
             ball->multiplier = (B_QUICK_BALL_MODIFIER >= GEN_5 ? 500 : 400);

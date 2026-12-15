@@ -332,6 +332,14 @@ static const struct PokeBallParticles sBallParticles[POKEBALL_COUNT] =
         .particleAnimationFunc = TimerBallOpenParticleAnimation,
     },
 
+    [BALL_NUZLOCKE] =
+    {
+        POKE_BALL_ANIMATION(TAG_PARTICLES_TIMER_BALL, gBattleAnimSpriteGfx_Particles, gBattleAnimSpritePal_CircleImpact),
+        .openFadeColor = RGB(29, 30, 30),
+        .animNums = 5,
+        .particleAnimationFunc = TimerBallOpenParticleAnimation,
+    },
+
     [BALL_QUICK] =
     {
         POKE_BALL_ANIMATION(TAG_PARTICLES_QUICK_BALL, gBattleAnimSpriteGfx_Particles2, gBattleAnimSpritePal_Particles2),

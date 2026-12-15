@@ -47,6 +47,7 @@ void ItemUseOutOfBattle_HexOrb(u8 taskId);
 void ItemUseOutOfBattle_CandyBox(u8 taskId);
 void ItemUseOutOfBattle_NatureChanger(u8 taskId);
 void ItemUseOutOfBattle_GenderChanger(u8 taskId);
+void ItemUseOutOfBattle_AbilityChanger(u8 taskId);
 void ItemUseInBattle_BagMenu(u8 taskId);
 void ItemUseInBattle_PartyMenu(u8 taskId);
 void ItemUseInBattle_PartyMenuChooseMove(u8 taskId);

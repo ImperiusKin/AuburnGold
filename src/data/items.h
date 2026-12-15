@@ -368,6 +368,21 @@ const struct ItemInfo gItemsInfo[] =
         .iconPalette = gItemIconPalette_RepeatBall,
     },
 
+    [ITEM_NUZLOCKE_BALL] =
+    {
+        .name = ITEM_NAME("Nuzlocke Ball"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "Always works when\n"
+            "in Nuzlocke mode."),
+        .pocket = POCKET_POKE_BALLS,
+        .type = ITEM_USE_BAG_MENU,
+        .battleUsage = EFFECT_ITEM_THROW_BALL,
+        .secondaryId = BALL_NUZLOCKE,
+        .iconPic = gItemIcon_NuzlockeBall,
+        .iconPalette = gItemIconPalette_NuzlockeBall,
+    },
+
     [ITEM_QUICK_BALL] =
     {
         .name = ITEM_NAME("Quick Ball"),
@@ -18156,6 +18171,23 @@ const struct ItemInfo gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_GenderChanger,
         .iconPic = gItemIcon_BerserkGene,
         .iconPalette = gItemIconPalette_BerserkGene,
+    },
+ 
+    [ITEM_ABILITY_CHANGER] =
+    {
+        .name = ITEM_NAME("Ability Changer"),
+        .price = 0,
+        .importance = 1,
+        .description = COMPOUND_STRING(
+            "An item that lets\n"
+            "you change a\n"
+            "Pokémon ability."),
+        .pocket = POCKET_KEY_ITEMS,
+        .sortType = ITEM_TYPE_FIELD_USE,
+        .type = ITEM_USE_PARTY_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_AbilityChanger,
+        .iconPic = gItemIcon_AbilityChanger,
+        .iconPalette = gItemIconPalette_AbilityChanger,
     },
 };
 

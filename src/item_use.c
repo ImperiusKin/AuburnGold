@@ -314,6 +314,12 @@ void ItemUseOutOfBattle_GenderChanger(u8 taskId)
     SetUpItemUseCallback(taskId);
 }
 
+void ItemUseOutOfBattle_AbilityChanger(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_AbilityChanger;
+    SetUpItemUseCallback(taskId);
+}
+
 void ItemUseOutOfBattle_PokeVial(u8 taskId)
 {
     u8 vialUses = VarGet(VAR_POKEVIAL_USES);

@@ -31,6 +31,8 @@ extern const u32 gBallGfx_Dusk[];
 extern const u16 gBallPal_Dusk[];
 extern const u32 gBallGfx_Timer[];
 extern const u16 gBallPal_Timer[];
+extern const u32 gBallGfx_Nuzlocke[];
+extern const u16 gBallPal_Nuzlocke[];
 extern const u32 gBallGfx_Quick[];
 extern const u16 gBallPal_Quick[];
 extern const u32 gBallGfx_Repeat[];
@@ -419,6 +421,8 @@ extern const u32 gItemIcon_BeastBall[];
 extern const u16 gItemIconPalette_BeastBall[];
 extern const u32 gItemIcon_CherishBall[];
 extern const u16 gItemIconPalette_CherishBall[];
+extern const u32 gItemIcon_NuzlockeBall[];
+extern const u16 gItemIconPalette_NuzlockeBall[];
 // Medicine
 extern const u32 gItemIcon_Potion[];
 extern const u16 gItemIconPalette_Potion[];
@@ -1796,6 +1800,8 @@ extern const u32 gItemIcon_LustrousGlobe[];
 extern const u16 gItemIconPalette_LustrousGlobe[];
 extern const u32 gItemIcon_BerserkGene[];
 extern const u16 gItemIconPalette_BerserkGene[];
+extern const u32 gItemIcon_AbilityChanger[];
+extern const u16 gItemIconPalette_AbilityChanger[];
 
 extern const u32 gItemIcon_FairyFeather[];
 extern const u16 gItemIconPalette_FairyFeather[];

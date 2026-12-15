@@ -1220,7 +1220,6 @@ enum __attribute__((packed)) Item
     ITEM_NATURE_CHANGER = 881,
     ITEM_GENDER_CHANGER = 882,
 
-
     //New Megas
     // Mega stones for megas added in LevelUpData-PokemonUpdates (icons are Glimmoranite copies)
     ITEM_APPLETUNITE = 1038,
@@ -1252,6 +1251,9 @@ enum __attribute__((packed)) Item
     ITEM_HAXORUSITE = 1064,
     ITEM_HYDREIGONITE = 1065,
     ITEM_GOODRITE = 1066,
+
+    ITEM_NUZLOCKE_BALL = 1067,
+    ITEM_ABILITY_CHANGER = 1068,
 
     ITEMS_COUNT,
     ITEM_FIELD_ARROW = ITEMS_COUNT,
