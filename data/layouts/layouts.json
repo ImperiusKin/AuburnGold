@@ -9941,7 +9941,7 @@
       "id": "LAYOUT_ECRUTEAK_CITY",
       "name": "Ecruteak_City_Layout",
       "width": 54,
-      "height": 36,
+      "height": 39,
       "primary_tileset": "gTileset_General_Jotho",
       "secondary_tileset": "gTileset_Ecruteak",
       "border_filepath": "data/layouts/Ecruteak_City/border.bin",
