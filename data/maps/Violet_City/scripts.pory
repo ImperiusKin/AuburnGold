@@ -3,3 +3,10 @@ mapscripts Violet_City_MapScripts {
         setrespawn(HEAL_LOCATION_VIOLET_CITY)
     }
 }
+
+script Violet_City_EventScript_Gym_Block {
+    lock
+    faceplayer
+    msgbox(format("Sorry, right now the Leader is training somewhere else, maybe you could check Sprout Tower while you wait him to come back!"), MSGBOX_DEFAULT)
+    release
+}
