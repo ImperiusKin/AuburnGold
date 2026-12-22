@@ -1,3 +1,44 @@
 mapscripts Violet_City_Gym_MapScripts {
 	
 }
+
+script Violet_City_Gym_EventScript_Trainer_Falkner {
+    lock
+    faceplayer
+    if(flag(FLAG_DEFEATED_FALKNER)){
+        goto(Violet_City_Gym_EventScript_Falkner_After_Battle)
+    }
+    msgbox(format("Welcome to the Violet City Gym.\pI'm Falkner, the Gym Leader here.\pAs the first Gym Leader most Trainers face on their journey, I've chosen not to arrange my Gym to give my Pokémon any particular advantage.\pInstead, I rely on their speed, precision, and natural abilities to carry us through battle.\pAfter all, a skilled Trainer should be able to make the most of their Pokémon, regardless of the battlefield.\pFor this challenge, I'll offer you a choice.\pYou can face me in a traditional Single Battle or test your coordination in a Double Battle.\pDefeating me in either format will earn you the Zephyr Badge and a TM as your reward.\pHowever, if you choose the Double Battle and emerge victorious, I'll award you a second TM for overcoming the greater challenge.\pSo, which challenge will you take?"), MSGBOX_DEFAULT)
+    multichoice(0, 0, MULTI_NONE, FALSE)
+    switch(var(VAR_RESULT)){
+        case 0:
+            msgbox(format("Let's see how well you can command your Pokémon one at a time!\pPrepare yourself!"), MSGBOX_DEFAULT)
+            trainerbattle_no_intro(TRAINER_FALKNER_SINGLE, format("Impressive... You anticipated my every move."))
+            msgbox(format("That was an excellent battle. You remained composed and adapted to everything I threw at you.\pThat's the mark of a capable Trainer.\pYou've earned the Zephyr Badge!"), MSGBOX_DEFAULT)
+            //Give Badge and Fanfare
+            msgbox(format("Wear it proudly. It's proof that you've overcome the Violet City Gym.\pRemember, the higher you soar, the stronger the winds you'll face.\pKeep pushing yourself, and I'm certain you'll reach even greater heights.\pAdditionally, your efforts earned you the TM Aerial Ace. May it never fail you."), MSGBOX_DEFAULT)
+            giveitem(ITEM_TM_AERIAL_ACE, 1)
+            msgbox(format("Keep honing that teamwork. It'll serve you well in the battles ahead."), MSGBOX_DEFAULT)
+        break
+        case 1:
+            msgbox(format("Excellent choice.\pDouble Battles demand more than individual strength. Your Pokémon must work together, anticipate each other's movements, and cover each other's weaknesses.\pShow me how well you've mastered that teamwork!\pLet's begin!"), MSGBOX_DEFAULT)
+            trainerbattle_no_intro(TRAINER_FALKNER_DOUBLE, format("Impressive... You anticipated my every move."))
+            msgbox(format("An outstanding performance! You demonstrated not only strength, but excellent coordination between your Pokémon. Knowing how to make two Pokémon fight as one is no easy feat.\pYou've more than earned the Zephyr Badge!"), MSGBOX_DEFAULT)
+            //Give Badge and Fanfare
+            msgbox(format("I've prepared some extra rewards for you. Consider them a testament to your skill and determination.\pYour efforts earned you both the TMs Aerial Ace and Roost. May their use bring you greater rewards."), MSGBOX_DEFAULT)
+            giveitem(ITEM_TM_ROOST, 1)
+            giveitem(ITEM_TM_AERIAL_ACE, 1)
+            msgbox(format("Keep honing that teamwork. It'll serve you well in the battles ahead."), MSGBOX_DEFAULT)
+        break
+        default:
+            msgbox(format("Very well.\pTake whatever time you need to prepare.\pI'll be here when you're ready."), MSGBOX_DEFAULT)
+        break
+    }
+    release
+    end
+}
+
+script Violet_City_Gym_EventScript_Falkner_After_Battle {
+    msgbox(format("Every battle offers something worth learning.\pWhether fighting alone or alongside a partner, a Pokémon's greatest strength comes from the trust it shares with its Trainer.\pNever stop striving for greater heights."), MSGBOX_DEFAULT)
+    release
+}

@@ -1,3 +1,17 @@
 mapscripts Sprout_Tower_F2_MapScripts {
 	
 }
+
+const SPROUT_TOWER_F2_TRAINER_1= TRAINER_CALVIN_1
+script Sprout_Tower_F2_EventScript_Trainer_1{
+    trainerbattle_single(SPROUT_TOWER_F2_TRAINER_1, format("A sprout cannot become a mighty tree overnight.\pHave you the patience to nurture your Pokémon's strength?"), format("Perhaps I still have much growing to do..."))
+    msgbox(format("A patient Trainer knows when to strike and when to endure.\pYou would do well to remember that."), MSGBOX_AUTOCLOSE)
+    end
+}
+
+const SPROUT_TOWER_F2_TRAINER_2= TRAINER_CALVIN_1
+script Sprout_Tower_F2_EventScript_Trainer_2 {
+    trainerbattle_single(SPROUT_TOWER_F2_TRAINER_2, format("The tallest trees survive by bending with the wind.\pLet us see how well you adapt to adversity!"), format("You weathered my challenge admirably..."))
+    msgbox(format("Even the strongest Pokémon can falter when faced with the unexpected.\pA wise Trainer learns to bend rather than break."), MSGBOX_AUTOCLOSE)
+    end
+}

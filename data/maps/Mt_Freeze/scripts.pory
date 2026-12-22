@@ -36,7 +36,7 @@ script Mt_Freeze_EventScript_Grusha{
             msgbox(format("Let's see how long you last in the cold."))
             trainerbattle_no_intro(TRAINER_GRUSHA, format("...Huh. Guess I underestimated you."))
             msgbox(format("You handled yourself pretty well. Most Trainers panic when the weather turns against them. You didn't. ...That's worth something. Go on. You've earned the right to continue. Just remember... One wrong move can send everything crashing down. ...Before you go, take these"))
-            giveitem(ITEM_HEX_ORB, 1)
+            giveitem(ITEM_TM_ICY_WIND, 1)
             msgbox(format("That TM contains Icy Wind. It damages your opponent while lowering their Speed. Useful for slowing down anything that gets too aggressive."))
             giveitem(ITEM_SHELL_BELL, 1)
             msgbox(format("here's a Shell Bell. It restores a little HP whenever your Pokémon deals damage. ...Nothing fancy, but knowing how to use what you've got can make all the difference. Anyway... Good luck out there."))

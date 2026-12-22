@@ -1,3 +1,10 @@
 mapscripts Sprout_Tower_MapScripts {
 	
 }
+
+const SPROUT_TOWER_F1_TRAINER_1= TRAINER_CALVIN_1
+script Sprout_Tower_EventScript_Trainer_1 {
+    trainerbattle_single(SPROUT_TOWER_F1_TRAINER_1, format("Like the smallest seed, every great Trainer must begin somewhere.\pShow me how far you've grown!"), format("Your roots have grown strong indeed..."))
+    msgbox(format("Strength without humility is like a tree without roots.\pRemember that as you climb the tower."), MSGBOX_AUTOCLOSE)
+    end
+}

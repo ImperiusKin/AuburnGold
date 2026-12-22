@@ -1,3 +1,45 @@
 mapscripts Sprout_Tower_F3_MapScripts {
 	
 }
+
+const SPROUT_TOWER_F3_TRAINER_1= TRAINER_CALVIN_1
+script Sprout_Tower_F3_EventScript_Trainer_1 {
+    trainerbattle_single(SPROUT_TOWER_F3_TRAINER_1, format("You have overcome three trials to stand before me.\pBut growth comes only to those who persevere!\pShow me your resolve!"), format("Your determination is unwavering..."))
+    msgbox(format("You have proven yourself worthy of the final challenge.\pMilo awaits you.\pGo forth, and let your strength blossom!"), MSGBOX_AUTOCLOSE)
+    end
+}
+
+const TRAINER_MILO = TRAINER_CALVIN_1
+script Sprout_Tower_F3_EventScript_Milo{
+    lock
+    faceplayer
+    if(flag(FLAG_DEFEATED_MILO)){
+        msgbox(format("Hey there! Still exploring the tower?\pThese Sages have taught me a thing or two about patience.\pThough I reckon I'd rather be out tending my fields!\pGood luck with the rest of your journey!"), MSGBOX_DEFAULT)
+    }
+    else{
+        goto(Sprout_Tower_F3_EventScript_Milo_Battle)
+    }
+    release
+    end
+}
+
+script Sprout_Tower_F3_EventScript_Milo_Battle{
+    msgbox(format("Well, would you look at that! You've made it all the way to the top!\pThose Sages sure know how to put a Trainer through their paces, don't they?\pWhen I heard about this tower, I knew it'd be the perfect place to hold my challenge!\pAfter all, raising Pokémon is a lot like tending crops.\pYou need patience, hard work, and a whole lot of care to see 'em grow strong!\pAnd judging by how far you've come, I'd say you've been doing a fine job!\pNow then, how about we see what your Pokémon can really do?"), MSGBOX_DEFAULT)
+    msgbox(format("Ready for a battle?"), MSGBOX_YESNO)
+    if (var(VAR_RESULT) == YES) {
+        msgbox(format("Alright, let's give it everything we've got!\pTime to show you the strength of a well-raised team!"), MSGBOX_DEFAULT)
+        trainerbattle_no_intro(TRAINER_MILO, format("Hahaha! Now that's what I call a fine battle!"))
+        msgbox(format("You've got some mighty impressive Pokémon there!\pI could tell from the way they battled that you've put a lot of time into raising 'em.\pThat's something I can respect!\pKeep looking after your team, and I'm sure you'll go far in this tournament.\pJust remember, even the strongest Pokémon started out small!\pIt's how you raise 'em that makes all the difference.\pOh, nearly forgot!\pCan't have you leaving empty-handed after a battle like that!\pFirst up, here's the TM for Bullet Seed!"), MSGBOX_DEFAULT)
+        giveitem(ITEM_TM_BULLET_SEED, 1)
+        msgbox(format("It fires seeds at your opponent two to five times in a row. Might not look like much, but those hits can really add up!\pAnd I've got something a bit special for you, too. An Ability Patch!"), MSGBOX_DEFAULT)
+        giveitem(ITEM_ABILITY_PATCH, 1)
+        msgbox(format("This handy little item can change a Pokémon's regular Ability to its Hidden Ability!\pJust like farming, sometimes all it takes is the right care to bring out something special!\pWell then, best of luck with the rest of the tournament!\pI'll be rooting for you!"), MSGBOX_DEFAULT)
+        setflag(FLAG_DEFEATED_MILO)
+    } else {
+        msgbox(format("No worries!\pA good farmer knows there's no sense rushing the harvest!\pTake all the time you need. I'll be right here!"), MSGBOX_DEFAULT)
+    }
+    release
+    end
+
+}
+
