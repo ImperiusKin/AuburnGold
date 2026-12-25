@@ -9946,6 +9946,16 @@
       "secondary_tileset": "gTileset_Ecruteak",
       "border_filepath": "data/layouts/Ecruteak_City/border.bin",
       "blockdata_filepath": "data/layouts/Ecruteak_City/map.bin"
+    },
+    {
+      "id": "LAYOUT_BLACKTHORN_CITY",
+      "name": "Blackthorn_City_Layout",
+      "width": 60,
+      "height": 45,
+      "primary_tileset": "gTileset_General_Jotho",
+      "secondary_tileset": "gTileset_Blackthorn",
+      "border_filepath": "data/layouts/Blackthorn_City/border.bin",
+      "blockdata_filepath": "data/layouts/Blackthorn_City/map.bin"
     }
   ]
 }
