@@ -9956,6 +9956,16 @@
       "secondary_tileset": "gTileset_Blackthorn",
       "border_filepath": "data/layouts/Blackthorn_City/border.bin",
       "blockdata_filepath": "data/layouts/Blackthorn_City/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE30_HOME",
+      "name": "Route30_Home_Layout",
+      "width": 10,
+      "height": 12,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Players_House",
+      "border_filepath": "data/layouts/Route30_Home/border.bin",
+      "blockdata_filepath": "data/layouts/Route30_Home/map.bin"
     }
   ]
 }

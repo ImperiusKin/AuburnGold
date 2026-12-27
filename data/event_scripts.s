@@ -1827,3 +1827,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Ecruteak_City/scripts.inc"
 
 	.include "data/maps/Blackthorn_City/scripts.inc"
+
+	.include "data/maps/Route30_Home/scripts.inc"
