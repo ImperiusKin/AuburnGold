@@ -9487,7 +9487,7 @@
     {
       "id": "LAYOUT_BLUEMOON_FALLS",
       "name": "bluemoon_falls_Layout",
-      "width": 46,
+      "width": 50,
       "height": 51,
       "primary_tileset": "gTileset_General_Jotho",
       "secondary_tileset": "gTileset_Cherrygrove_City",

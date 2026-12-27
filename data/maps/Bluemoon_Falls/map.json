@@ -16,13 +16,6 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 19,
-      "y": 40,
-      "elevation": 0,
-      "dest_map": "MAP_CHERRYGROVE_CITY_CONNECTION_BLUEMOON_FALLS",
-      "dest_warp_id": "1"
-    },
-    {
       "x": 21,
       "y": 40,
       "elevation": 0,
@@ -30,7 +23,7 @@
       "dest_warp_id": "1"
     },
     {
-      "x": 20,
+      "x": 23,
       "y": 40,
       "elevation": 0,
       "dest_map": "MAP_CHERRYGROVE_CITY_CONNECTION_BLUEMOON_FALLS",
@@ -38,6 +31,13 @@
     },
     {
       "x": 22,
+      "y": 40,
+      "elevation": 0,
+      "dest_map": "MAP_CHERRYGROVE_CITY_CONNECTION_BLUEMOON_FALLS",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 24,
       "y": 40,
       "elevation": 0,
       "dest_map": "MAP_CHERRYGROVE_CITY_CONNECTION_BLUEMOON_FALLS",
