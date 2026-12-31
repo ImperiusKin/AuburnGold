@@ -1761,3 +1761,14 @@ const struct Tileset gTileset_Blackthorn =
     .metatileAttributes = gMetatileAttributes_Blackthorn,
     .callback = NULL,
 };
+
+const struct Tileset gTileset_SaffronRevamp =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_SaffronRevamp,
+    .palettes = gTilesetPalettes_SaffronRevamp,
+    .metatiles = gMetatiles_SaffronRevamp,
+    .metatileAttributes = gMetatileAttributes_SaffronRevamp,
+    .callback = NULL,
+};

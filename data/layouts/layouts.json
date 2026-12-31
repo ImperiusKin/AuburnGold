@@ -9966,6 +9966,16 @@
       "secondary_tileset": "gTileset_Players_House",
       "border_filepath": "data/layouts/Route30_Home/border.bin",
       "blockdata_filepath": "data/layouts/Route30_Home/map.bin"
+    },
+    {
+      "id": "LAYOUT_SAFFRON_CITY_REVAMP",
+      "name": "SaffronCityRevamp_Layout",
+      "width": 74,
+      "height": 54,
+      "primary_tileset": "gTileset_General_Jotho",
+      "secondary_tileset": "gTileset_SaffronRevamp",
+      "border_filepath": "data/layouts/SaffronCityRevamp/border.bin",
+      "blockdata_filepath": "data/layouts/SaffronCityRevamp/map.bin"
     }
   ]
 }

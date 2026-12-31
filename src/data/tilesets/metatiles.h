@@ -468,3 +468,6 @@ const u16 gMetatileAttributes_Ecruteak[] = INCBIN_U16("data/tilesets/secondary/e
 
 const u16 gMetatiles_Blackthorn[] = INCBIN_U16("data/tilesets/secondary/blackthorn/metatiles.bin");
 const u16 gMetatileAttributes_Blackthorn[] = INCBIN_U16("data/tilesets/secondary/blackthorn/metatile_attributes.bin");
+
+const u16 gMetatiles_SaffronRevamp[] = INCBIN_U16("data/tilesets/secondary/saffron_revamp/metatiles.bin");
+const u16 gMetatileAttributes_SaffronRevamp[] = INCBIN_U16("data/tilesets/secondary/saffron_revamp/metatile_attributes.bin");
